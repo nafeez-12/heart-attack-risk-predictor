@@ -1,0 +1,103 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Heart Disease Prediction</title>
+  </head>
+
+  <body>
+    <h1>Heart Disease Prediction System</h1>
+
+    <form method="POST">
+      <input type="number" name="age" placeholder="Age" required /><br /><br />
+
+      <input
+        type="number"
+        name="sex"
+        placeholder="Sex (0/1)"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="cp"
+        placeholder="Chest Pain Type"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="trestbps"
+        placeholder="Blood Pressure"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="chol"
+        placeholder="Cholesterol"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="fbs"
+        placeholder="Fasting Blood Sugar"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="restecg"
+        placeholder="ECG Result"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="thalach"
+        placeholder="Max Heart Rate"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="exang"
+        placeholder="Exercise Angina"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        step="any"
+        name="oldpeak"
+        placeholder="Old Peak"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="slope"
+        placeholder="Slope"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="ca"
+        placeholder="Major Vessels"
+        required
+      /><br /><br />
+
+      <input
+        type="number"
+        name="thal"
+        placeholder="Thalassemia"
+        required
+      /><br /><br />
+
+      <button type="submit">Predict</button>
+    </form>
+
+    <h2>{{ prediction }}</h2>
+  </body>
+</html>
